@@ -1,0 +1,248 @@
+package com.netz.ReconTxns.Model;
+
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table(name="rupayft88")
+public class RupayFT88 
+{
+	@Id
+	@GeneratedValue(strategy=GenerationType.IDENTITY)
+	private int sno;
+	private String iOrA="";
+	private String mti="";
+	private String funCd="";
+	private String recNum="";
+	private String dtTmLcTxn="";
+	private String pan="";
+	private String rrn="";
+	private String acqInstCd="";
+	private String apprvlCd="";
+	private String crdAcptTrmId="";
+	private String amtTxn="";
+	private String ccyCdTxn="";
+	private String amtAdd="";
+	private String txnOrgInstCd="";
+	private String txnDesInstCd="";
+	private String unFlNm="";
+	private String dtSet="";
+	private String setDCInd="";
+	private String amtSet="";
+	private String ccyCdSet="";
+	private String convRtSet="";
+	private String amtBil="";
+	private String convRtBil="";
+	private String ccyCdBil="";
+	private String rgcsRcvdDt="";
+	private String atd="";
+	private String filedate="";
+	private String fileType="";
+	private String filename="";
+	private String msgSys="";
+	private String byWhom="";
+	private String remarks="";
+	public int getSno() {
+		return sno;
+	}
+	public void setSno(int sno) {
+		this.sno = sno;
+	}
+	public String getiOrA() {
+		return iOrA;
+	}
+	public void setiOrA(String iOrA) {
+		this.iOrA = iOrA;
+	}
+	public String getMti() {
+		return mti;
+	}
+	public void setMti(String mti) {
+		this.mti = mti;
+	}
+	public String getFunCd() {
+		return funCd;
+	}
+	public void setFunCd(String funCd) {
+		this.funCd = funCd;
+	}
+	public String getRecNum() {
+		return recNum;
+	}
+	public void setRecNum(String recNum) {
+		this.recNum = recNum;
+	}
+	public String getDtTmLcTxn() {
+		return dtTmLcTxn;
+	}
+	public void setDtTmLcTxn(String dtTmLcTxn) {
+		this.dtTmLcTxn = dtTmLcTxn;
+	}
+	public String getPan() {
+		return pan;
+	}
+	public void setPan(String pan) {
+		this.pan = pan;
+	}
+	public String getRrn() {
+		return rrn;
+	}
+	public void setRrn(String rrn) {
+		this.rrn = rrn;
+	}
+	public String getAcqInstCd() {
+		return acqInstCd;
+	}
+	public void setAcqInstCd(String acqInstCd) {
+		this.acqInstCd = acqInstCd;
+	}
+	public String getApprvlCd() {
+		return apprvlCd;
+	}
+	public void setApprvlCd(String apprvlCd) {
+		this.apprvlCd = apprvlCd;
+	}
+	public String getCrdAcptTrmId() {
+		return crdAcptTrmId;
+	}
+	public void setCrdAcptTrmId(String crdAcptTrmId) {
+		this.crdAcptTrmId = crdAcptTrmId;
+	}
+	public String getAmtTxn() {
+		return amtTxn;
+	}
+	public void setAmtTxn(String amtTxn) {
+		this.amtTxn = amtTxn;
+	}
+	public String getCcyCdTxn() {
+		return ccyCdTxn;
+	}
+	public void setCcyCdTxn(String ccyCdTxn) {
+		this.ccyCdTxn = ccyCdTxn;
+	}
+	public String getAmtAdd() {
+		return amtAdd;
+	}
+	public void setAmtAdd(String amtAdd) {
+		this.amtAdd = amtAdd;
+	}
+	public String getTxnOrgInstCd() {
+		return txnOrgInstCd;
+	}
+	public void setTxnOrgInstCd(String txnOrgInstCd) {
+		this.txnOrgInstCd = txnOrgInstCd;
+	}
+	public String getTxnDesInstCd() {
+		return txnDesInstCd;
+	}
+	public void setTxnDesInstCd(String txnDesInstCd) {
+		this.txnDesInstCd = txnDesInstCd;
+	}
+	public String getUnFlNm() {
+		return unFlNm;
+	}
+	public void setUnFlNm(String unFlNm) {
+		this.unFlNm = unFlNm;
+	}
+	public String getDtSet() {
+		return dtSet;
+	}
+	public void setDtSet(String dtSet) {
+		this.dtSet = dtSet;
+	}
+	public String getSetDCInd() {
+		return setDCInd;
+	}
+	public void setSetDCInd(String setDCInd) {
+		this.setDCInd = setDCInd;
+	}
+	public String getAmtSet() {
+		return amtSet;
+	}
+	public void setAmtSet(String amtSet) {
+		this.amtSet = amtSet;
+	}
+	public String getCcyCdSet() {
+		return ccyCdSet;
+	}
+	public void setCcyCdSet(String ccyCdSet) {
+		this.ccyCdSet = ccyCdSet;
+	}
+	public String getConvRtSet() {
+		return convRtSet;
+	}
+	public void setConvRtSet(String convRtSet) {
+		this.convRtSet = convRtSet;
+	}
+	public String getAmtBil() {
+		return amtBil;
+	}
+	public void setAmtBil(String amtBil) {
+		this.amtBil = amtBil;
+	}
+	public String getConvRtBil() {
+		return convRtBil;
+	}
+	public void setConvRtBil(String convRtBil) {
+		this.convRtBil = convRtBil;
+	}
+	public String getCcyCdBil() {
+		return ccyCdBil;
+	}
+	public void setCcyCdBil(String ccyCdBil) {
+		this.ccyCdBil = ccyCdBil;
+	}
+	public String getRgcsRcvdDt() {
+		return rgcsRcvdDt;
+	}
+	public void setRgcsRcvdDt(String rgcsRcvdDt) {
+		this.rgcsRcvdDt = rgcsRcvdDt;
+	}
+	public String getAtd() {
+		return atd;
+	}
+	public void setAtd(String atd) {
+		this.atd = atd;
+	}
+	public String getFiledate() {
+		return filedate;
+	}
+	public void setFiledate(String filedate) {
+		this.filedate = filedate;
+	}
+	public String getFileType() {
+		return fileType;
+	}
+	public void setFileType(String fileType) {
+		this.fileType = fileType;
+	}
+	public String getFilename() {
+		return filename;
+	}
+	public void setFilename(String filename) {
+		this.filename = filename;
+	}
+	public String getMsgSys() {
+		return msgSys;
+	}
+	public void setMsgSys(String msgSys) {
+		this.msgSys = msgSys;
+	}
+	public String getByWhom() {
+		return byWhom;
+	}
+	public void setByWhom(String byWhom) {
+		this.byWhom = byWhom;
+	}
+	public String getRemarks() {
+		return remarks;
+	}
+	public void setRemarks(String remarks) {
+		this.remarks = remarks;
+	}
+	
+	
+}
